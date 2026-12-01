@@ -14,7 +14,7 @@ This portfolio contains practical examples of how I can assist businesses and th
 - Customer communication
 - Email support
 - Handling customer complaints
-- Data entry and organisation
+- Data entry and organization
 - Online research
 - Administrative assistance
 - Written communication
